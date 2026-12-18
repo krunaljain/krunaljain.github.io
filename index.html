@@ -1,371 +1,321 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krunal Jain — Observability, Search &amp; Networking</title>
+  <meta name="description" content="Krunal Jain is a technical lead across observability, search, discovery and networking, with design proposals merged into Cilium and Cortex.">
+  <meta name="author" content="Krunal Jain">
+  <meta name="theme-color" content="#05070d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grid-bg" aria-hidden="true"></div>
 
-  <head>
+<nav class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="dot"></span>Krunal Jain</a>
+    <ul>
+      <li><a href="#cilium">Cilium</a></li>
+      <li><a href="#hybrid">Hybrid routing</a></li>
+      <li><a href="#cortex">Cortex</a></li>
+      <li><a href="#kubernetes">Kubernetes</a></li>
+      <li><a href="#record">Record</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Krunal Jain</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom fonts for this template -->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
-    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="css/resume.min.css" rel="stylesheet">
-
-  </head>
-
-  <body id="page-top">
-
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-      <a class="navbar-brand js-scroll-trigger" href="#page-top">
-        <span class="d-block d-lg-none">Krunal Jain</span>
-        <span class="d-none d-lg-block">
-          <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/profile.jpg" alt="">
-        </span>
-      </a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#awards">Awards</a>
-          </li>
-        </ul>
+<header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <div class="pill reveal"><span class="pulse"></span>Technical lead, observability · Apple</div>
+      <h1 class="reveal">I design large-scale<br>systems across<br><span class="grad">observability, search and networking.</span></h1>
+      <p class="lead reveal">
+        Technical lead on observability, search and discovery platforms at <strong>Apple</strong> and <strong>Amazon</strong>.
+        Upstream contributor to <strong>Kubernetes</strong>, with design proposals merged into <strong>Cilium</strong> (shipping in v1.20) and <strong>Cortex</strong>.
+      </p>
+      <div class="btns reveal">
+        <a class="btn primary" href="#cilium">See the Cilium work <span>→</span></a>
+        <a class="btn" href="https://github.com/krunaljain">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/krunal-jain-ab198394/">LinkedIn</a>
       </div>
-    </nav>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="ring"></div>
+      <img src="img/profile.jpg" alt="Krunal Jain">
+      <div class="float f1"><b>v1.20</b><span>Cilium release</span></div>
+      <div class="float f2"><b>2 + 2</b><span>proposals merged</span></div>
+    </div>
+  </div>
+</header>
 
-    <div class="container-fluid p-0">
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Apple</span><span>Microsoft</span><span>Amazon</span><span>Splunk</span><span>SignalFx</span><span>Google</span><span>Cilium</span><span>Cortex</span><span>Kubernetes</span>
+    <span>Apple</span><span>Microsoft</span><span>Amazon</span><span>Splunk</span><span>SignalFx</span><span>Google</span><span>Cilium</span><span>Cortex</span><span>Kubernetes</span>
+  </div>
+</div>
 
-      <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about">
-        <div class="my-auto">
-          <h1 class="mb-0">Krunal
-            <span class="text-primary">Jain</span>
-          </h1>
-          <div class="subheading mb-5">611 S, Park Street, Salt Lake City, Utah. (801) 864-8097·
-            <a href="mailto:name@email.com">krunal.bitsy@gmail.com</a>
+<main>
+
+  <section id="highlights" class="wrap">
+    <div class="eyebrow reveal">Highlights</div>
+    <h2 class="reveal">The short version.</h2>
+    <div class="bento">
+      <div class="tile big reveal">
+        <div class="num"><span data-count="2">0</span></div>
+        <h3>Cilium design proposals merged</h3>
+        <p>Cilium is a CNCF graduated project. Both proposals were reviewed and merged by its maintainers in July 2025, and both are in the v1.20 release.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="num"><span data-count="2">0</span></div>
+        <h3>Cortex proposals merged</h3>
+        <p>Client-identity rate limiting for ingestion and queries, merged upstream July 2026.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="num"><span data-count="5">0</span></div>
+        <h3>Employers since 2019</h3>
+        <p>Observability and cloud infrastructure at Apple, Microsoft, Amazon, Splunk and SignalFx.</p>
+      </div>
+      <div class="tile wide reveal">
+        <div class="tile-row">
+          <div>
+            <h3>Technical lead roles</h3>
+            <p>Leading the visualization and agentic platform at Apple, and search and discovery on a data lake platform at Amazon.</p>
           </div>
-          <p class="lead mb-5"> I am graduate student at the University of Utah pursuing masters in Computer Science. I have 2 years of professional experience as a full stack Software Engineer.
-            I interned at Google in the summer of 2018 working with the Google Kubernetes Engine Storage Lifecycle team. My manager was Lucien
-            Avramov (lucienav@google.com) and my mentors were Michelle Au (msau@google.com) and David Zhu (dyzz@google.com). Prior to that, I worked for
-            2 years as a full stack Software Engineer and worked on the Factory Pre Owned Collection portal for General Motors US, which is one of the busiest website in the preowned vehicles domain.
-
-          </p>
-          <div class="social-icons">
-            <a href="https://www.linkedin.com/in/krunal-jain-ab198394/">
-              <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="https://github.com/krunaljain">
-              <i class="fab fa-github"></i>
-            </a>
-            <a href="">
-              <i class="fab fa-twitter"></i>
-            </a>
-            <a href="https://www.facebook.com/krunalbitsy">
-              <i class="fab fa-facebook-f"></i>
-            </a>
-          </div>
+          <div class="chips"><span>Apple</span><span>Amazon</span></div>
         </div>
-      </section>
-
-      <hr class="m-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
-        <div class="my-auto">
-          <h2 class="mb-5">Experience</h2>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Software Engineering Intern</h3>
-              <div class="subheading mb-3">Google</div>
-              <ul>
-                <li>
-                  Google Cloud Filestore Container Storage Interface Driver IP Reservation
-                  Added IP reservation functionality to avoid IP conflicts between Kubernetes services and Google Cloud Filestore instances. <br>
-                  <a href = "https://github.com/kubernetes-sigs/gcp-filestore-csi-driver/pull/12/">Commit Link</a>
-                </li>
-
-                 <li>Added E2E testing functionality to run tests on remote Google Cloud Filestore instances. <br>
-                   <a href = "https://github.com/kubernetes-sigs/gcp-filestore-csi-driver/pull/21/">Commit Link</a> </li>
-
-                 <li>Resolved Kubernetes File System type defaulting to ext4 to abide with API specs.<br>
-                   <a href = "https://github.com/kubernetes/kubernetes/pull/65499/">Commit Link</a> </li>
-
-                  <li>Resolved Kubernetes volume rounding bug which rounded the requested claim to GBs instead of GiBs leading to additional storage allocation. <br>
-                  <a href=" https://github.com/kubernetes/kubernetes/pull/66172 " >Commit Link</a> <br>
-                  <a href="https://github.com/kubernetes/kubernetes/pull/66324">Commit Link</a> </li>
-
-                <li>Created an onboarding document comprising of the entire flow of tutorials, labs and readings used to get started with Kubernetes. </li>
-
-                <li>Performed Critical User Journey for installation of Istio with Google Kubernetes Engine. </li>
-
-                <li>Participated in surveys with technical writers to enhance Kubernetes documentation. </li>
-
-                <li>All implemented functionality active in production. </li>
-
-              </ul>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">May 2018 - August 2018</span>
-            </div>
+      </div>
+      <div class="tile wide reveal">
+        <div class="tile-row">
+          <div>
+            <h3>Judge, CES Innovation Awards 2027</h3>
+            <p>Selected by the Consumer Technology Association to evaluate product submissions for the 2027 awards program.</p>
           </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Software Engineer</h3>
-              <div class="subheading mb-3">CDK Global</div>
-              <ul>
-                <li>Developed REST services using spring boot.</li>
-                <li>Worked towards queuing requests to service using RabbitMQ.</li>
-                <li>Optimized search performance using Elasticsearch.</li>
-                <li>Aided migration of services to AWS and Docker. </li>
-                <li>Client side development involved cookie functionality and web development. </li>
-                <li>Knowledge of testing frameworks like Jasmine and Selenium. </li>
-                <li>Developed interactive dashboard to report business metrics to clients. </li>
-                <li>Software development using Agile methodology.</li>
-              </ul>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">August 2015 - July 2017</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Software Engineering Intern</h3>
-              <div class="subheading mb-3">CDK Global</div>
-              <ul>
-                <li>Developed a metrics dashboard using SpringBoot and Angular JS to evaluate team performance. </li>
-                <li> Developed three web applications Hospital Management System, Hotel Management System and Movie ticket booking system using C# at the backend.</li>
-              <li>  Developed a PGN parser using C# that processes a PGN file and simulates the chess game on the console.</li>
-              </ul>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">June 2015 - July 2015</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Graduate Teaching Assistant</h3>
-                 <div class="subheading mb-3">University of Utah</div>
-              <ul>
-                <li> TA for Graduate Computer Architecture course CS 6810.</li>
-              </ul>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">August 2018 -  Present</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Graduate Research Assistant</h3>
-            <div class="subheading mb-3">University of Utah</div>
-             <ul>
-               <li> My research focused on the interaction of Operating Systems with the underlying cache architecture.  </li>
-               <li>  Worked towards optimizing routing strategies for multi channel caches to reduce system energy and execution time.</li>
-              </ul>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">January 2018 - May 2018</span>
-            </div>
-          </div>
-
-
-
+          <div class="chips"><span>Consumer Technology Association</span><span>2026</span></div>
         </div>
+      </div>
+    </div>
+  </section>
 
-      </section>
+  <section id="cilium" class="wrap">
+    <div class="eyebrow reveal">Featured work · Cilium CFP-39876</div>
+    <h2 class="reveal">Making ClusterMesh scale by exporting less.</h2>
+    <p class="sub reveal">
+      ClusterMesh synchronizes endpoints, identities and services between every cluster in a mesh, so the state each agent holds
+      grows with the size of the mesh. This proposal lets operators decide, per namespace, what gets exported.
+    </p>
 
-      <hr class="m-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education">
-        <div class="my-auto">
-          <h2 class="mb-5">Education</h2>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">University of Utah</h3>
-              <div class="subheading mb-3">Master of Science</div>
-              <div>Computer Science</div>
-              <p>GPA: 3.77</p>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">August 2017 - May 2019</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Pune Institute of Computer Technology</h3>
-              <div class="subheading mb-3">Bachelor of Science</div>
-              <div>Electronics and Telecommunication</div>
-              <p>GPA: 3.55</p>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">August 2011 - May 2015</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Sir Parashurambhau College</h3>
-              <div class="subheading mb-3">Science</div>
-              <p>GPA: A</p>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">August 2009 - May 2011</span>
-            </div>
-          </div>
-
+    <div class="demo reveal" id="demo">
+      <div class="demo-top">
+        <div class="seg" role="tablist" aria-label="Export model">
+          <button role="tab" class="on" data-mode="all">Every namespace exported</button>
+          <button role="tab" data-mode="opt">Per-namespace opt-in</button>
         </div>
-      </section>
-
-      <hr class="m-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills">
-        <div class="my-auto">
-          <h2 class="mb-5">Skills</h2>
-
-          <div class="subheading mb-3">Programming Languages &amp; Tools</div>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <i class="fab fa-html5"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-css3-alt"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-js-square"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-angular"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-react"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-node-js"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-sass"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-less"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-wordpress"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-gulp"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-grunt"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fab fa-npm"></i>
-            </li>
-          </ul>
-
-          <div class="subheading mb-3">Workflow</div>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Full Stack Software Development and Testing</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Professional experience with cloud and containerization</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Cross Functional Teams</li>
-            <li>
-              <i class="fa-li fa fa-check"></i>
-              Agile Development &amp; Scrum</li>
-          </ul>
-        </div>
-      </section>
-
-      <hr class="m-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
-        <div class="my-auto">
-          <h2 class="mb-5">Interests</h2>
-          <p>Apart from being a Software Engineer, I enjoy most of my time being outdoors. In the winter, I am an avid skier and novice ice climber. During the warmer months, I enjoy mountain biking, free climbing, and kayaking.</p>
-          <p class="mb-0">When forced indoors, I follow a number of sci-fi and fantasy genre movies and television shows, I am an aspiring chef, and I spend a large amount of my free time exploring the latest technology advancements in the software development world.</p>
-        </div>
-      </section>
-
-      <hr class="m-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="awards">
-        <div class="my-auto">
-          <h2 class="mb-5">Awards &amp; Certifications</h2>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              CLASH contest winner at Credenz 2013</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              CLASH contest winner at Credenz 2014</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              PRADNYA Algorithm design contest winner at Impetus and Concepts 2014</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Part of college Robocon team which competed in national finals</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Java certification from Seed Infotech, Pune</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Android application development workshop under Mr. Vikas Patel</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Adavanced Javascript workshop conducted by T.K. Magesh</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Chair of CDK Global Toastmasters Club</li>
-          </ul>
-        </div>
-      </section>
-
+        <div class="readout"><span id="exp-count">36</span><small> of 36 namespaces exported</small></div>
+      </div>
+      <svg id="mesh" viewBox="0 0 640 380" role="img" aria-label="Illustration of six clusters exchanging namespace state"></svg>
+      <div class="demo-foot">Illustration only: each lit square is a namespace whose state is synchronized to the other clusters. Not measured data.</div>
     </div>
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <div class="case-grid">
+      <div class="case reveal">
+        <h4>What shipped</h4>
+        <p>Cilium v1.20.0 (July 2026) adds the Helm value <code>clustermesh.defaultGlobalNamespace</code>. It defaults to <code>true</code>, so existing behavior is unchanged. Operators opt namespaces out or in individually.</p>
+      </div>
+      <div class="case reveal">
+        <h4>My role</h4>
+        <p>Co-author, listed first on the proposal. Designed while at Microsoft and merged 2025-07-25 by Cilium maintainer Joe Stringer.</p>
+      </div>
+      <div class="case reveal">
+        <h4>Where it shows up</h4>
+        <p>Microsoft's preview docs for cross-cluster networking in Azure Kubernetes Fleet Manager describe a managed Cilium mesh configured with <code>clustermesh-default-global-namespace: false</code>.</p>
+      </div>
+    </div>
+    <p class="links reveal"><a href="https://github.com/cilium/design-cfps/pull/74">Design proposal and review ↗</a></p>
+  </section>
 
-    <!-- Plugin JavaScript -->
-    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
 
-    <!-- Custom scripts for this template -->
-    <script src="js/resume.min.js"></script>
+  <section id="hybrid" class="wrap">
+    <div class="eyebrow reveal">Featured work · Cilium CFP-32810</div>
+    <h2 class="reveal">Hybrid routing: fast inside, tunneled between.</h2>
+    <p class="sub reveal">
+      Cilium could route pod traffic natively or wrap it in a tunnel, but one setting applied to the whole mesh.
+      Hybrid routing mode uses native routing inside a cluster and encapsulation for traffic between clusters.
+    </p>
 
-  </body>
+    <div class="demo reveal" id="hdemo">
+      <div class="demo-top">
+        <div class="seg" role="tablist" aria-label="Routing mode">
+          <button role="tab" data-hmode="native">Native</button>
+          <button role="tab" data-hmode="tunnel">Tunnel</button>
+          <button role="tab" class="on" data-hmode="hybrid">Hybrid</button>
+        </div>
+        <div class="readout hro"><small id="h-read">Within a cluster: native · Between clusters: encapsulated</small></div>
+      </div>
+      <svg id="hnet" viewBox="0 0 640 300" role="img" aria-label="Illustration of traffic inside and between two clusters under three routing modes"></svg>
+      <div class="demo-foot">Illustration only: a ringed packet is encapsulated. It shows which path each mode uses, not performance.</div>
+    </div>
 
+    <div class="case-grid">
+      <div class="case reveal"><h4>What it is</h4><p>A routing mode that combines the two existing ones: native routing for pod-to-pod traffic within a cluster, and encapsulation across cluster boundaries.</p></div>
+      <div class="case reveal"><h4>My role</h4><p>One of three named authors of the proposal. The three of us arrived at the design together in a joint design session. The proposal cites AI-workload networking as a motivating case.</p></div>
+      <div class="case reveal"><h4>Status</h4><p>Merged 2025-07-29 by Cilium maintainer Joe Stringer. The hybrid routing mode is in Cilium v1.20.0. A separate, unrelated user request for this behavior was closed by the maintainers as a duplicate of this proposal.</p></div>
+    </div>
+    <p class="links reveal"><a href="https://github.com/cilium/design-cfps/pull/73">Design proposal and review ↗</a></p>
+  </section>
+
+  <section id="cortex" class="wrap">
+    <div class="eyebrow reveal">Featured work · Cortex design proposals</div>
+    <h2 class="reveal">Rate limits that can tell clients apart.</h2>
+    <p class="sub reveal">
+      Cortex enforces limits per tenant, so a single noisy client can use up the quota that every other client in that tenant depends on.
+      These proposals add limits keyed on client identity, layered under the tenant quota, for both writes and queries.
+    </p>
+
+    <div class="demo reveal" id="cdemo">
+      <div class="demo-top">
+        <div class="seg" role="tablist" aria-label="Limit model">
+          <button role="tab" class="on" data-cmode="tenant">Tenant limit only</button>
+          <button role="tab" data-cmode="client">With client-identity limits</button>
+        </div>
+        <div class="readout hro"><small id="c-read"></small></div>
+      </div>
+      <div class="cbars" id="cbars"></div>
+      <div class="demo-foot">Illustration only: bars show relative request volume in arbitrary units, not measured data.</div>
+    </div>
+
+    <div class="case-grid">
+      <div class="case reveal"><h4>What it is</h4><p>Two design proposals: client-identity limits on the ingestion (write) path and on the query path, enforced beneath the existing tenant quota.</p></div>
+      <div class="case reveal"><h4>My role</h4><p>Author of the proposals.</p></div>
+      <div class="case reveal"><h4>Status</h4><p>Proposals merged upstream on 2026-07-22. The ingestion implementation is open for review as a separate pull request.</p></div>
+    </div>
+    <p class="links reveal">
+      <a href="https://github.com/cortexproject/cortex/pull/7681">Merged proposals ↗</a> ·
+      <a href="https://github.com/cortexproject/cortex/pull/7947">Implementation PR (open) ↗</a>
+    </p>
+  </section>
+
+
+  <section id="kubernetes" class="wrap">
+    <div class="eyebrow reveal">Featured work · Kubernetes upstream</div>
+    <h2 class="reveal">Fixes that were backported to Kubernetes releases.</h2>
+    <p class="sub reveal">
+      In 2018, on the Google Kubernetes Engine storage team, I fixed bugs in Kubernetes itself and built IP reservation for the GCP Filestore CSI driver.
+      Eight of my pull requests merged into <code>kubernetes/kubernetes</code>, four of them as backports to the release-1.10 and release-1.11 branches.
+    </p>
+
+    <div class="demo reveal">
+      <div class="demo-top">
+        <div class="eyebrow" style="margin:0">July 2018 · kubernetes/kubernetes</div>
+        <div class="readout"><span>8</span><small> merged PRs, 4 backported</small></div>
+      </div>
+      <svg class="kgraph" viewBox="0 0 640 250" role="img" aria-label="Timeline of merged pull requests on master and the release-1.11 and release-1.10 branches">
+        <g class="lane"><text x="8" y="50">master</text><line x1="70" y1="60" x2="620" y2="60"/></g>
+        <g class="lane"><text x="8" y="120">release-1.11</text><line x1="70" y1="130" x2="620" y2="130"/></g>
+        <g class="lane"><text x="8" y="190">release-1.10</text><line x1="70" y1="200" x2="620" y2="200"/></g>
+        <path d="M110 60 C 130 60, 120 130, 150 130"/>
+        <path d="M110 60 C 140 60, 130 200, 172 200"/>
+        <path d="M286 60 C 330 60, 330 200, 372 200"/>
+        <path d="M308 60 C 380 60, 400 130, 560 130"/>
+        <g class="pr"><circle cx="110" cy="60" r="7"/><text x="110" y="82">#65499</text></g>
+        <g class="pr"><circle cx="132" cy="60" r="5" class="minor"/><text x="140" y="42">#66047</text></g>
+        <g class="pr"><circle cx="286" cy="60" r="7"/><text x="270" y="82">#66172</text></g>
+        <g class="pr"><circle cx="308" cy="60" r="7"/><text x="320" y="82">#66324</text></g>
+        <g class="pr bp"><circle cx="150" cy="130" r="6"/><text x="150" y="152">#66037</text></g>
+        <g class="pr bp"><circle cx="172" cy="200" r="6"/><text x="172" y="222">#66035</text></g>
+        <g class="pr bp"><circle cx="372" cy="200" r="6"/><text x="372" y="222">#66355</text></g>
+        <g class="pr bp"><circle cx="560" cy="130" r="6"/><text x="560" y="152">#66356</text></g>
+      </svg>
+      <div class="demo-foot">Large dots are PRs to master. Purple dots are cherry-picks merged to release branches. Positions are schematic.</div>
+    </div>
+
+    <div class="case-grid">
+      <div class="case reveal">
+        <h4>CSI default filesystem</h4>
+        <p>Kubernetes defaulted the filesystem type of CSI volumes to ext4, contrary to the API spec. I removed the defaulting (<a href="https://github.com/kubernetes/kubernetes/pull/65499">#65499</a>) and fixed the related API comments (<a href="https://github.com/kubernetes/kubernetes/pull/66047">#66047</a>). Backported in <a href="https://github.com/kubernetes/kubernetes/pull/66037">#66037</a> and <a href="https://github.com/kubernetes/kubernetes/pull/66035">#66035</a>.</p>
+      </div>
+      <div class="case reveal">
+        <h4>Volume size rounding</h4>
+        <p>A change rounded requested claims in GB, but GCE persistent disks are allocated in GiB chunks, so users received extra storage. I reverted it (<a href="https://github.com/kubernetes/kubernetes/pull/66172">#66172</a>) and fixed the disk-resizing end-to-end tests (<a href="https://github.com/kubernetes/kubernetes/pull/66324">#66324</a>). Backported in <a href="https://github.com/kubernetes/kubernetes/pull/66356">#66356</a> and <a href="https://github.com/kubernetes/kubernetes/pull/66355">#66355</a>.</p>
+      </div>
+      <div class="case reveal">
+        <h4>GCP Filestore CSI driver</h4>
+        <p>Added IP block reservation so Kubernetes services and Filestore instances avoid address conflicts (<a href="https://github.com/kubernetes-sigs/gcp-filestore-csi-driver/pull/12">#12</a>), plus the end-to-end test template and docs (<a href="https://github.com/kubernetes-sigs/gcp-filestore-csi-driver/pull/21">#21</a>, <a href="https://github.com/kubernetes-sigs/gcp-filestore-csi-driver/pull/18">#18</a>, <a href="https://github.com/kubernetes-sigs/gcp-filestore-csi-driver/pull/20">#20</a>). Four merged PRs in total.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="record" class="wrap">
+    <div class="eyebrow reveal">The public record</div>
+    <h2 class="reveal">Every claim links to a pull request.</h2>
+
+    <div class="rail reveal">
+      <div class="rail-line"></div>
+      <div class="ev"><time>2025-07-25</time><b>CFP-39876 merged</b><span>ClusterMesh per-namespace export</span><a href="https://github.com/cilium/design-cfps/pull/74">cilium/design-cfps#74 ↗</a></div>
+      <div class="ev"><time>2025-07-29</time><b>CFP-32810 merged</b><span>Hybrid routing mode, one of three authors</span><a href="https://github.com/cilium/design-cfps/pull/73">cilium/design-cfps#73 ↗</a></div>
+      <div class="ev"><time>2026-07-22</time><b>Cortex proposals merged</b><span>Client-identity rate limiting</span><a href="https://github.com/cortexproject/cortex/pull/7681">cortex#7681 ↗</a></div>
+      <div class="ev"><time>2026-07-29</time><b>Cilium v1.20.0 released</b><span>Includes both Cilium features</span><a href="https://github.com/cilium/cilium/releases/tag/v1.20.0">Release notes ↗</a></div>
+    </div>
+  </section>
+
+  <section id="experience" class="wrap">
+    <div class="eyebrow reveal">Experience</div>
+    <h2 class="reveal">Observability, end to end.</h2>
+
+    <div class="tl">
+      <div class="job reveal"><div class="when">Oct 2025 – present</div><div class="body"><h3>Technical Lead, Visualization and Agentic Platform</h3><div class="org">Apple</div><p>Technical lead for the visualization and agentic layer of Apple's observability organization. Designing multi-tenant rate limiting for the metrics backend.</p></div></div>
+      <div class="job reveal"><div class="when">Sep 2024 – Oct 2025</div><div class="body"><h3>Senior Software Engineer</h3><div class="org">Microsoft</div><p>Co-authored two Cilium design proposals for large-scale multi-cluster networking, both merged upstream.</p></div></div>
+      <div class="job reveal"><div class="when">Aug 2021 – Mar 2024</div><div class="body"><h3>Technical Lead, Search and Discovery</h3><div class="org">Amazon</div><p>Technical lead for search and discovery on an internal data lake platform.</p></div></div>
+      <div class="job reveal"><div class="when">Sep 2019 – Aug 2021</div><div class="body"><h3>Software Engineer</h3><div class="org">Splunk</div><p>Observability engineering after Splunk's acquisition of SignalFx.</p></div></div>
+      <div class="job reveal"><div class="when">Jun 2019 – Sep 2019</div><div class="body"><h3>Software Engineer</h3><div class="org">SignalFx</div><p>First role in metrics and observability.</p></div></div>
+      <div class="job reveal"><div class="when">May – Aug 2018</div><div class="body"><h3>Software Engineering Intern</h3><div class="org">Google</div><p>Kubernetes storage on the GKE team.</p></div></div>
+      <div class="job reveal"><div class="when">Aug 2015 – Jul 2017</div><div class="body"><h3>Software Engineer</h3><div class="org">CDK Global</div><p>Spring Boot REST services, RabbitMQ request queuing, Elasticsearch search, and AWS and Docker migration. Built a client-facing business-metrics dashboard.</p></div></div>
+    </div>
+
+    <div class="two">
+      <div class="card reveal">
+        <h3>University of Utah</h3>
+        <p class="meta">M.S. Computer Science · 2017 – 2019 · GPA 3.77</p>
+        <p>Graduate research on operating-system interaction with cache architecture and routing for multi-channel caches. Teaching assistant for graduate computer architecture.</p>
+      </div>
+      <div class="card reveal">
+        <h3>Pune Institute of Computer Technology</h3>
+        <p class="meta">B.E. Electronics and Telecommunication · 2011 – 2015 · GPA 3.55</p>
+        <p>Winner of the CLASH coding contest (2013, 2014) and the PRADNYA algorithm design contest (2014). Robocon national finals team.</p>
+      </div>
+    </div>
+
+    <div class="stack reveal">
+      <span>Kubernetes</span><span>Cilium and eBPF</span><span>ClusterMesh</span><span>Cortex</span><span>Prometheus</span><span>OpenTelemetry</span><span>Multi-tenant systems</span><span>Distributed systems</span><span>Go</span><span>Python</span><span>AWS</span>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="contact reveal">
+      <h2>Let's talk.</h2>
+      <p>Open to conversations about multi-cluster networking, observability platforms and agentic systems.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:krunal.bitsy@gmail.com">krunal.bitsy@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/krunal-jain-ab198394/">LinkedIn</a>
+        <a class="btn" href="https://github.com/krunaljain">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Krunal Jain. Views are my own.</div></footer>
+
+<script src="js/main.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/demos.js"></script>
+</body>
 </html>
